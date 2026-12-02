@@ -47,6 +47,7 @@ const FOOTER_COLUMNS: FooterColumn[] = [
       { label: 'About OMX Lab', href: '/company' },
       { label: 'How we work', href: '/company' },
       { label: 'Company details', href: '/company' },
+      { label: 'Internships', href: '/interns' },
       { label: 'Start a project', href: START_PROJECT_HREF },
       { label: 'GitHub', href: SITE.github },
     ],

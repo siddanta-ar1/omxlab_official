@@ -35,6 +35,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
   { kind: 'Page', title: 'Products', href: '/products', detail: 'Products we make and run ourselves.', keywords: 'saksi kkkhane unsaid noteacher focusift' },
   { kind: 'Page', title: 'Solutions', href: '/solutions', detail: 'What we build for each kind of organisation.', keywords: 'industries sectors hospitality retail education heritage events' },
   { kind: 'Page', title: 'Research', href: '/research', detail: 'Papers, proposals and research projects.', keywords: 'papers science humansign sign language' },
+  { kind: 'Page', title: 'Internships', href: '/interns', detail: 'Our interns, what they built, and their certificates.', keywords: 'intern internship certificate verify ankit chaudhary anmol poudel students csit' },
   { kind: 'Page', title: 'Company', href: '/company', detail: 'Who we are, how we work, company details.', keywords: 'about registration pan address contact' },
   { kind: 'Page', title: 'Start a project', href: START_PROJECT_HREF, detail: SITE.email, keywords: 'contact email hire quote' },
 
